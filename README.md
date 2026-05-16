@@ -1,4 +1,4 @@
-# FarmOS — Farm & Cattle Management System
+# GororaFarms — Farm & Cattle Management System
 
 A full-featured farm management dashboard built with **React 18 + TypeScript + Tailwind CSS + Recharts**.
 
@@ -7,7 +7,7 @@ A full-featured farm management dashboard built with **React 18 + TypeScript + T
 ## Project Structure
 
 ```
-farmos/
+GororaFarms/
 ├── index.html
 ├── package.json
 ├── vite.config.ts

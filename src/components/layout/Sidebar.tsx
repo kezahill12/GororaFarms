@@ -38,7 +38,7 @@ export function Sidebar({ active, onNavigate }: Props) {
           className="text-[16px] font-semibold tracking-tight"
           style={{ color: 'var(--sidebar-accent)', fontFamily: "'DM Serif Display', serif" }}
         >
-          FarmOS
+          GororaFarms
         </span>
       </div>
 
