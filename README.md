@@ -2,6 +2,10 @@
 
 A full-featured farm management dashboard built with **React 18 + TypeScript + Tailwind CSS + Recharts**.
 
+> 📐 **New to this repo?** Read [`ARCHITECTURE.md`](./ARCHITECTURE.md) first — it explains how navigation, data flow, and component layers actually work, plus a checklist for adding new pages.
+
+**Backend repo:** _add link here once created_ (Spring Boot 3 + PostgreSQL + JWT — see its `docs/API.md` for the endpoint contract this frontend will consume)
+
 ---
 
 ## Project Structure
